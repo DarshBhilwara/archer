@@ -1,5 +1,5 @@
 # About
-This is my arch installation process.
+This is my arch installation process. This is for an old version since I have since shifted to NixOS
 
 ## Create Arch ISO
 Create a bootable usb with arch installation image from <https://archlinux.org/download/> and boot in the live environment.
